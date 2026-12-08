@@ -1,0 +1,94 @@
+[
+  {
+    "id": "sipena-idx-bengkulu",
+    "indexLabel": "01",
+    "featured": true,
+    "category": "Sistem Informasi",
+    "year": "2026",
+    "title": "Sistem Informasi Perencanaan dan Edukasi (SIPENA) IDX Bengkulu (Capstone Project)",
+    "role": "Pengembang Web Laravel (Capstone Project Sistem Informasi, UNIB)",
+    "summary": "Aplikasi web berbasis Laravel untuk perencanaan dan edukasi IDX Bengkulu pada Capstone Project Sistem Informasi Universitas Bengkulu, meraih penghargaan Outstanding Project UNIB 2026.",
+    "stack": ["Laravel", "PHP"],
+    "image": "/project-sipena.jpg",
+    "imageAlt": "Tangkapan layar antarmuka halaman utama SIPENA IDX Bengkulu dengan menu jadwal kegiatan, kurikulum edukasi, dan portal mitra",
+    "caseStudy": {
+      "problem": "[DETAIL BELUM DIISI]: Tambahkan latar belakang kebutuhan perencanaan dan edukasi di IDX Bengkulu sebelum sistem ini dibuat.",
+      "approach": "Dikembangkan menggunakan framework Laravel (PHP). [DETAIL BELUM DIISI]: Uraikan arsitektur modul, peran Anda di tim, dan rancangan basis data proyek ini.",
+      "outcome": "Tercatat pada CV sebagai penerima penghargaan Outstanding Project, Capstone Project Sistem Informasi, UNIB 2026.",
+      "repoUrl": "",
+      "liveUrl": ""
+    }
+  },
+  {
+    "id": "sistem-informasi-perpustakaan",
+    "indexLabel": "02",
+    "featured": false,
+    "category": "Sistem Informasi",
+    "year": "2025",
+    "title": "Sistem Informasi Perpustakaan",
+    "role": "Pengembang Web Laravel",
+    "summary": "Aplikasi web sistem informasi perpustakaan yang dibangun menggunakan Laravel. Tambahkan ringkasan fitur katalog, peminjaman, dan basis data proyek ini di public/data/projects.json.",
+    "stack": ["Laravel", "PHP"],
+    "caseStudy": {
+      "problem": "[DETAIL BELUM DIISI]: Jelaskan alur pencatatan buku atau peminjaman yang ingin diselesaikan.",
+      "approach": "Dibangun menggunakan framework Laravel (PHP). [DETAIL BELUM DIISI]: Jelaskan struktur tabel basis data, relasi model, dan antarmuka yang dibuat.",
+      "outcome": "[HASIL BELUM DIISI]: Tambahkan status penggunaan atau hasil uji proyek ini.",
+      "repoUrl": "",
+      "liveUrl": ""
+    }
+  },
+  {
+    "id": "sistem-seleksi-ppdb",
+    "indexLabel": "03",
+    "featured": false,
+    "category": "Sistem Informasi",
+    "year": "2025",
+    "title": "Sistem Seleksi Penerimaan Peserta Didik Baru",
+    "role": "Pengembang Web Laravel",
+    "summary": "Aplikasi web sistem seleksi penerimaan peserta didik baru yang dibangun menggunakan Laravel. Tambahkan deskripsi alur pendaftaran dan verifikasi proyek ini di public/data/projects.json.",
+    "stack": ["Laravel", "PHP"],
+    "caseStudy": {
+      "problem": "[DETAIL BELUM DIISI]: Jelaskan kebutuhan proses seleksi dan pencatatan pendaftar.",
+      "approach": "Dibangun menggunakan framework Laravel (PHP). [DETAIL BELUM DIISI]: Jelaskan rancangan alur pendaftaran, validasi data, dan pengelolaan basis data.",
+      "outcome": "[HASIL BELUM DIISI]: Tambahkan keterangan hasil implementasi proyek ini.",
+      "repoUrl": "",
+      "liveUrl": ""
+    }
+  },
+  {
+    "id": "sistem-manajemen-toko",
+    "indexLabel": "04",
+    "featured": false,
+    "category": "Sistem Informasi",
+    "year": "2025",
+    "title": "Sistem Manajemen Toko",
+    "role": "Pengembang Web Laravel",
+    "summary": "Aplikasi web sistem manajemen toko yang dibangun menggunakan Laravel. Tambahkan detail pengelolaan stok, transaksi, dan modul utama proyek ini di public/data/projects.json.",
+    "stack": ["Laravel", "PHP"],
+    "caseStudy": {
+      "problem": "[DETAIL BELUM DIISI]: Jelaskan kebutuhan pengelolaan barang dan transaksi toko.",
+      "approach": "Dibangun menggunakan framework Laravel (PHP). [DETAIL BELUM DIISI]: Jelaskan skema data, modul CRUD, dan antarmuka yang Anda kerjakan.",
+      "outcome": "[HASIL BELUM DIISI]: Tambahkan hasil atau status akhir proyek ini.",
+      "repoUrl": "",
+      "liveUrl": ""
+    }
+  },
+  {
+    "id": "game-tangkap-skripsi",
+    "indexLabel": "05",
+    "featured": false,
+    "category": "Game",
+    "year": "2025",
+    "title": "Game Tangkap Skripsi",
+    "role": "Pengembang Game (Java OOP, Greenfoot)",
+    "summary": "Permainan berbasis Java dengan pendekatan Object-Oriented Programming (OOP) yang dikembangkan menggunakan Greenfoot. Tambahkan mekanik permainan dan tautan repositori bila tersedia.",
+    "stack": ["Java", "OOP", "Greenfoot"],
+    "caseStudy": {
+      "problem": "[DETAIL BELUM DIISI]: Jelaskan konsep dan tujuan pembuatan Game Tangkap Skripsi.",
+      "approach": "Dikembangkan menggunakan Java dengan prinsip Object-Oriented Programming (OOP) pada lingkungan Greenfoot. [DETAIL BELUM DIISI]: Jelaskan rancangan kelas aktor, skor, dan aturan main.",
+      "outcome": "[HASIL BELUM DIISI]: Tambahkan catatan rilis atau demonstrasi proyek ini.",
+      "repoUrl": "",
+      "liveUrl": ""
+    }
+  }
+]

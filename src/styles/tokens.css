@@ -1,0 +1,60 @@
+:root {
+  /* Warna dasar editorial hangat (Mode Terang default) */
+  --bg-page: #f7f4ee;
+  --bg-surface: #efeae0;
+  --bg-elevated: #fffdf9;
+  --text-primary: #181613;
+  --text-secondary: #524c44;
+  --text-placeholder: #595249;
+  --border-subtle: #d6cec2;
+  --border-strong: #7a7165;
+  --accent: #a83b1f;
+  --accent-hover: #872d15;
+  --text-on-accent: #fffdf9;
+  --error: #9e1c1c;
+  --error-bg: #fdefef;
+  --success: #1b5e3a;
+  --success-bg: #edf7f1;
+  --shadow-elevated: 0 18px 42px rgba(24, 22, 19, 0.16);
+  --backdrop-color: rgba(24, 22, 19, 0.56);
+
+  /* Tipografi */
+  --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+
+  /* Skala radius terstruktur (R-11) */
+  --radius-tag: 2px;
+  --radius-control: 4px;
+  --radius-dialog: 6px;
+
+  /* Ritme spasi & lebar konten */
+  --container-max: 72rem;
+  --gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --section-space: clamp(3rem, 7vw, 6rem);
+
+  /* Transisi terarah (MOTION 2) */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
+}
+
+:root[data-theme='dark'] {
+  --bg-page: #141210;
+  --bg-surface: #1e1b18;
+  --bg-elevated: #26221e;
+  --text-primary: #f3efe7;
+  --text-secondary: #b8afa2;
+  --text-placeholder: #aba295;
+  --border-subtle: #363029;
+  --border-strong: #8c8275;
+  --accent: #e87152;
+  --accent-hover: #f28b70;
+  --text-on-accent: #141210;
+  --error: #f07575;
+  --error-bg: #2e1b1b;
+  --success: #63c78d;
+  --success-bg: #162920;
+  --shadow-elevated: 0 22px 48px rgba(0, 0, 0, 0.52);
+  --backdrop-color: rgba(10, 9, 8, 0.72);
+}
